@@ -32,7 +32,7 @@ If the value is **off** the script won't update the forum, it won't save any con
 
 ### longdelay / shortdelay
 
-The program scans a _list_ of threads. When a thread has been scanned, the script needs to (or should) wait a little before making another request. The short delay is the number of seconds between each request. If the last post in the list has been reached, long delay will be waited. If the script doesn't find any new posts in a thread and if the list has not been processed all the way, the script will skip the short delay value and go straight to the next thread.
+The program scans a _list_ of threads. When a thread has been scanned, the script needs to (or should) wait a little before making another request. The short delay is the number of seconds between each request. If the last post in the list has been reached, long delay will be used as delay. If the script doesn't find any new posts in a thread and if the list has not been processed all the way, the script will skip the short delay value and go straight to the next thread.
 
 The default values are reasonable and there's really no need to change them.
 
