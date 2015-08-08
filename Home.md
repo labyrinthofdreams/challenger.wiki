@@ -168,3 +168,20 @@ Now that you know how to use template files, the other template the program will
 Now the last thing to do is to run the program. You can either double-click the main.exe file or go to Start->All Programs->Accessories->Command Prompt, then type cd "C:\Program Files (x86)\Challenger\main", press enter, type main.exe, and enter again.
 
 If you need to ignore or rescan a thread for whatever reason, then instead of just typing main.exe on the command prompt, you would write "main.exe -r" or "main.exe --reset". Both do the same thing. They force a rescan for all thread.
+
+## How scanning works
+
+One last piece of information you need to know and need to explain to users is how _scanning_ works. The program will search for all new posts in a thread and iterate through them one by one. When it scans a post, it goes through each line one by one. It will attempt to find if it contains any number of films seen patterns. 
+
+First it will search for lines that match the following pattern: !seen N, where N is a number. It can appear anywhere in the post. If the post contains !seen 0, it ignores all other !seen N commands. If it does not contain !seen 0, but contains one or more other !seen N commands, it will get the highest N. If it finds a !seen command where N is greater than 0, that number will be set to the user's "number of seen films" value. A value of 0 will _remove_ that user from the results. They can post again to participate again. If it does not find any !seen N commands, it will attempt to find the following two patterns (these patterns are only matched at the _beginning_ of a line:
+
+First: NUMBER PERIOD SPACE TEXT  
+Example: 10. Seven Samurai (1954)  
+TEXT can be anything. It's just ignored. If a line matches this pattern, it will set NUMBER as the "number of seen films" value for this user. If it finds a larger number in one of the lines below that line, it will use that NUMBER instead.
+
+Another pattern is: NUMBER PERIOD? DASH NUMBER2 PERIOD SPACE TEXT  
+Example: 8-10. Shorts  
+Example: 8.-10. Shorts  
+TEXT is again ignored. ? means it's optional. In this pattern NUMBER2 is used as the "number of seen films" value.
+
+To put it simply, the program will find the largest number in a post that matches one of the above three patterns and use that value as the "number of seen films" value. If it finds another number in a later post, it will replace the old value, _even if_ that value is smaller.
