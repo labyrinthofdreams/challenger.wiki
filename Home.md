@@ -80,6 +80,8 @@ ignore=8063665, 8063666, 8063667
 
 Spaces are removed by the program.
 
+This value can be changed on-the-fly.
+
 ## Templates
 
 Next go to the template directory in the Challenger installation directory. 
@@ -161,3 +163,8 @@ To output them neatly in a table, use the following:
 
 Now that you know how to use template files, the other template the program will look for is the one for winners. When the **endtime** (see above) is reached, the program will remove that thread from being monitored and will make a new post with the winners. The template file it will search for in the template directory is thread_SectionName_-winners.html, e.g. threadJapaneseChallenge-winners.html.
 
+## Running the program
+
+Now the last thing to do is to run the program. You can either double-click the main.exe file or go to Start->All Programs->Accessories->Command Prompt, then type cd "C:\Program Files (x86)\Challenger\main", press enter, type main.exe, and enter again.
+
+If you need to ignore or rescan a thread for whatever reason, then instead of just typing main.exe on the command prompt, you would write "main.exe -r" or "main.exe --reset". Both do the same thing. They force a rescan for all thread.
