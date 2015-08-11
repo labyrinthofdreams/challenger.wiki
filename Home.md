@@ -34,12 +34,12 @@ If the value is **on** the script won't update the forum, it won't save any conf
 
 The program scans a _list_ of threads. When a thread has been scanned, the script needs to (or should) wait a little before making another request because the forum has a time limit to prevent posting too often. The short delay is the number of seconds between each request. If the last post in the list has been reached, long delay will be used as delay. If the script doesn't find any new posts in a thread and if the list has not been processed all the way, the script will skip the short delay value and go straight to the next thread.
 
-Let's say we're monitoring three threads: A, B, and C:
-Process A
-Wait shortdelay
-Process B
-Wait shortdelay
-Process C
+Let's say we're monitoring three threads: A, B, and C:  
+Process A  
+Wait shortdelay  
+Process B  
+Wait shortdelay  
+Process C  
 Wait longdelay, until we start with A again
 
 The default values are reasonable and there's really no need to change them. You can change the value of long delay if you wish.
