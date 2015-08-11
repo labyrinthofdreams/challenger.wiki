@@ -163,7 +163,7 @@ The code above shows you all the members that belong to each user object. You do
 
 To output them neatly in a table, use the following:
 
-> [table=2,fdfd,1]Username[c]Seen  
+> [table=2,Participants,1]Username[c]Seen  
 > {% for user in thread.users %}  
 > [c]{{ user.username }}[c]{{ user.seen }}  
 > {% endfor %}  
