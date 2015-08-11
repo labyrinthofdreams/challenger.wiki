@@ -92,7 +92,7 @@ There's two template files for each thread and we'll look at both.
 
 First post template file:
 
-When the script finds new updates it must update the first post. To do this, it will look for a file in the template directory called thread_SectionName_.html where SectionName is the name of the section. Remember earlier when we renamed out thread section to threadJapaneseChallenge? The program would therefore look for a file called threadJapaneseChallenge.html. It takes the contents of the file, renders it, and edits the post. Typical first post will contain at least the following:
+When the script finds new updates it must update the first post. To do this, it will look for a file in the template directory called threadSectionName.html where SectionName is the name of the section. Remember earlier when we renamed out thread section to threadJapaneseChallenge? The program would therefore look for a file called threadJapaneseChallenge.html. It takes the contents of the file, renders it, and edits the post. Typical first post will contain at least the following:
 
 > [center][big][big][big][big][b]Rewatch challenge[/b][/big][/big][/big][/big][/center]
 
@@ -161,7 +161,7 @@ To output them neatly in a table, use the following:
 > {% endfor %}  
 > [/table]
 
-Now that you know how to use template files, the other template the program will look for is the one for winners. When the **endtime** (see above) is reached, the program will remove that thread from being monitored and will make a new post with the winners. The template file it will search for in the template directory is thread_SectionName_-winners.html, e.g. threadJapaneseChallenge-winners.html.
+Now that you know how to use template files, the other template the program will look for is the one for winners. When the **endtime** (see above) is reached, the program will remove that thread from being monitored and will make a new post with the winners. The template file it will search for in the template directory is threadSectionName-winners.html, e.g. threadJapaneseChallenge-winners.html.
 
 ## Running the program
 
