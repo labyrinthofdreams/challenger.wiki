@@ -146,7 +146,7 @@ Everything between the first and third line is repeated for each post_id.
 
 You can add - after post_id to prevent the template engine from inserting two newlines: {{ post_id -}}
 
-The list of users contains a list of _objects_ so outputting them is slightly different. Since their objects, you must access available members in them. To output users you would write the following:
+The list of users contains a list of _objects_ so outputting them is slightly different. Since they're objects, you must access available members in them. To output users you would write the following:
 
 > {% for user in thread.users %}  
 > Username: {{ user.username }}  
