@@ -34,6 +34,14 @@ If the value is **on** the script won't update the forum, it won't save any conf
 
 The program scans a _list_ of threads. When a thread has been scanned, the script needs to (or should) wait a little before making another request because the forum has a time limit to prevent posting too often. The short delay is the number of seconds between each request. If the last post in the list has been reached, long delay will be used as delay. If the script doesn't find any new posts in a thread and if the list has not been processed all the way, the script will skip the short delay value and go straight to the next thread.
 
+Let's say we're monitoring three threads: A, B, and C:
+Process A
+Wait shortdelay
+Process B
+Wait shortdelay
+Process C
+Wait longdelay, until we start with A again
+
 The default values are reasonable and there's really no need to change them. You can change the value of long delay if you wish.
 
 Now we get to the important part. When you see square brackets [] with text between them, it's called a "section". The default configuration file has three sections: forum, script, thread0. If the text begins with the lowercase word "thread", the section refers to a monitored thread on the forum and all the key=value pairs under it refer to that thread. If you want to add more threads, you must copy-paste the section with all the key=value pairs and give it a unique name. Threads can be added and removed on-the-fly. A monitored thread section can be named anything, the only thing that matters is it must begin with the lowercase word "thread". By default we have a template for "thread0". You can rename this to e.g. threadJapaneseChallenge to give it a more descriptive name. Now let's look at the variables under the section:
