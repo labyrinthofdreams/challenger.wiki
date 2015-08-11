@@ -124,16 +124,16 @@ We will look at how to add the participants in a minute, but first something sim
 
 When the script renders a file, a _template engine_ takes the contents, looks for tags to replace with some value, and returns the contents with the tags replaced. For instance, if we were to write {{ name }} in the template file, it would attempt to replace _name_ with some value. The program does not expose anything called "name" to the template file so the substitution would fail. But if we were to write {{ thread.id }}, it would work, because the program exposes an object called "thread" that has a member called "id". It would replace the whole thing with the thread id. Valid names you can use in the template files are:
 
-forum_url: Forum URL
-thread.id: Thread id
-thread.forum_id: Forum id
-thread.section: Config script section name
-thread.end_time: Time the challenge is over
-thread.ignore: List of posts to ignore
-thread.last_page: Last processed page number
-thread.last_post_id: Last processes post id
-thread.title: Title of the thread
-thread.first_post_id: First post id
+forum_url: Forum URL  
+thread.id: Thread id  
+thread.forum_id: Forum id  
+thread.section: Config script section name  
+thread.end_time: Time the challenge is over  
+thread.ignore: List of posts to ignore  
+thread.last_page: Last processed page number  
+thread.last_post_id: Last processes post id  
+thread.title: Title of the thread  
+thread.first_post_id: First post id  
 thread.users: List of user objects with at least one seen film
 
 Two of the names are _lists_. To output them in the template file, you need something called a _loop_. To output the list of ignored posts, you would write the following piece of code in the template file:
