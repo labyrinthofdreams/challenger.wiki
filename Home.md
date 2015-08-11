@@ -100,7 +100,7 @@ There's two template files for each thread and we'll look at both.
 
 First post template file:
 
-When the script finds new updates it must update the first post. To do this, it will look for a file in the template directory called threadSectionName.html where SectionName is the name of the section. Remember earlier when we renamed out thread section to threadJapaneseChallenge? The program would therefore look for a file called threadJapaneseChallenge.html. It takes the contents of the file, renders it, and edits the post. Typical first post will contain at least the following:
+When the script finds new updates it must update the first post. To do this, it will look for a file in the template directory called threadSectionName.html where SectionName is the name of the section. Remember earlier when we renamed our thread section to threadJapaneseChallenge? The program would therefore look for a file called threadJapaneseChallenge.html. It takes the contents of the file, renders it, and edits the post. Typical first post will contain at least the following:
 
 > [center][big][big][big][big][b]Rewatch challenge[/b][/big][/big][/big][/big][/center]
 
