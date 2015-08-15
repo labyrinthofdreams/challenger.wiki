@@ -1,6 +1,6 @@
 Welcome to the challenger wiki!
 
-On this page I will guide you through the script setup step-by-step.
+On this page I will guide you through the script setup step-by-step. Note that the Wiki is only correct for the latest release.
 
 1) Go to the releases page and download the latest Windows executable: https://github.com/labyrinthofdreams/challenger/releases  
 2) Install the program  
