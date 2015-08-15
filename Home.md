@@ -14,7 +14,9 @@ This is a URL to the forum. It must be in the following format:
 
 http://s15.zetaboards.com/example/
 
-You can simply copy-paste this URL and replace 'example' with your forum name
+You can simply copy-paste this URL and replace 'example' with your forum name.
+
+**Note**: The URL must have a / character at the end!
 
 ### username
 
