@@ -179,7 +179,7 @@ If you need to ignore or rescan a thread for whatever reason, then instead of ju
 
 ## How scanning works
 
-One last piece of information you need to know and need to explain to users is how _scanning_ works. The program will search for all new posts in a thread and iterate through them one by one. When it scans a post, it goes through each line one by one. It will attempt to find if it contains any number of films seen patterns. 
+One last piece of information you need to know and need to explain to users is how _scanning_ works. The program will search for all new posts in a thread and iterate through them one by one. When it scans a post, it goes through each line one by one. It will attempt to find if it contains any number of films seen patterns. The script ignores quotes.
 
 First it will search for lines that match the following pattern: !seen N, where N is a number. It can appear anywhere in the post. The last found !seen N command in a post will be used. If it finds a !seen N command where N is greater than 0, that number will be set to the user's "number of seen films" value. A value of 0 will _remove_ that user from the results. They can post again to participate again. The !seen N command can be used for instance if a user quotes another user or posts a numbered list that would accidentally be counted as that user's "number of seen films" value. So if the user has seen 10 films they would add !seen 10 to their post.
 
