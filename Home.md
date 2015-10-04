@@ -12,9 +12,9 @@ On this page I will guide you through the script setup step-by-step. Note that t
 
 This is a URL to the forum. It must be in the following format:
 
-http://s15.zetaboards.com/example/
+http://s15.zetaboards.com/iCheckMovies/
 
-You can simply copy-paste this URL and replace 'example' with your forum name.
+If you're using this on another forum replace iCheckMovies with your forum name
 
 **Note**: The URL must have a / character at the end!
 
