@@ -58,9 +58,7 @@ http://s15.zetaboards.com/example/topic/8024980/1/
 
 Note: Since v2.0b6 this is no longer needed
 
-This is the _forum id_ where the thread was posted. To find this value open the forum section where the thread was posted. If the thread was posted under a section called "Challenges", open that section and the value e.g. in the URL below is **3164588**.
-
-http://s15.zetaboards.com/example/forum/3164588/
+This is the _forum id_ where the thread was posted. To find this value open the forum section where the thread was posted. If the thread was posted under a section called "Challenges" on the iCM forum then the value is **3033868**
 
 ### endtime
 
