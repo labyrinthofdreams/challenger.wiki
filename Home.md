@@ -175,7 +175,7 @@ Now that you know how to use template files, the other template the program will
 
 ## Running the program
 
-Now the last thing to do is to run the program. You can either double-click the main.exe file or go to Start->All Programs->Accessories->Command Prompt, then type cd "C:\Program Files (x86)\Challenger\main", press enter, type main.exe, and enter again.
+Now the last thing to do is to run the program. You can either double-click the main.exe file or go to Start->All Programs->Accessories->Command Prompt, then type cd "C:\Program Files (x86)\Challenger", press enter, type main.exe, and enter again.
 
 If you need to ignore or rescan a thread for whatever reason, then instead of just typing main.exe on the command prompt, you would write "main.exe -r" or "main.exe --reset". Both do the same thing. They force a rescan for all threads.
 
