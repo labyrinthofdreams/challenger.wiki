@@ -8,6 +8,8 @@ On this page I will guide you through the script setup step-by-step. Note that t
 4) Open config.ini in a text editor  
 5) Fill the missing values. Let's see what they mean:  
 
+If you want a shorter guide see the [Expert Guide](https://github.com/labyrinthofdreams/challenger/wiki/Expert-Guide).
+
 ### url
 
 This is a URL to the forum. It must be in the following format:
