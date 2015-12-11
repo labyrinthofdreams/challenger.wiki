@@ -10,6 +10,8 @@ On this page I will guide you through the script setup step-by-step. Note that t
 
 If you want a shorter guide see the [Expert Guide](https://github.com/labyrinthofdreams/challenger/wiki/Expert-Guide).
 
+Or see the [Just Scan The Bloody Thread!](https://github.com/labyrinthofdreams/challenger/wiki/Just-Scan-The-Bloody-Thread!) page.
+
 ### url
 
 This is a URL to the forum. It must be in the following format:
