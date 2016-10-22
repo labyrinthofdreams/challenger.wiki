@@ -16,7 +16,7 @@ Or see the [Just Scan The Bloody Thread!](https://github.com/labyrinthofdreams/c
 
 This is a URL to the forum. It must be in the following format:
 
-http://s15.zetaboards.com/iCheckMovies/
+http://www.icmforum.com/  
 
 If you're using this on another forum replace iCheckMovies with your forum name
 
