@@ -2,7 +2,7 @@
 
 Open config.ini and set these values:
 
-url = http://s15.zetaboards.com/iCheckMovies/  
+url = http://www.icmforum.com/  
 username = YOURUSERNAMEHERE  
 password = YOURPASSWORDHERE
 
