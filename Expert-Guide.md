@@ -4,7 +4,7 @@
 
 Forum URL. Format must be:
 
-http://s15.zetaboards.com/iCheckMovies/
+http://www.icmforum.com/
 
 **Note**: The URL must have a / character at the end!
 
