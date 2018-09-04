@@ -2,7 +2,7 @@
 
 Open config.ini and set these values:
 
-url = https://forum.icmforum.com/ 
+url = https://forum.icmforum.com/  
 username = YOURUSERNAMEHERE  
 password = YOURPASSWORDHERE
 
