@@ -4,7 +4,7 @@
 
 Forum URL. Format must be:
 
-http://www.icmforum.com/
+https://forum.icmforum.com/
 
 **Note**: The URL must have a / character at the end!
 
