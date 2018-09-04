@@ -99,7 +99,7 @@ thread.users is a list of objects:
 > {% for user in thread.users %}  
 > Username: {{ user.username }}  
 > Profile URL: {{ user.profile }}  
-> Rank: {{ user.rank }}
+> Rank: {{ user.rank }}  
 > Seen films: {{ user.seen }}  
 > Last post with seen film data: {{ user.last_post }}  
 > {% endfor %}
