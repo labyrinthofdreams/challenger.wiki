@@ -2,15 +2,15 @@
 
 Open config.ini and set these values:
 
-url = http://www.icmforum.com/  
+url = https://forum.icmforum.com/ 
 username = YOURUSERNAMEHERE  
 password = YOURPASSWORDHERE
 
-debug = on
+debug = on/off
 
 threadid = 1234567
 
-You can find thread id by opening the thread and copying the long number from the URL.
+You can find the thread id by opening the thread and copying the number after t= in the URL. If you can't see it, click the thread title link above posts.
 
 Then go to template directory and open thread0.html in a text editor and copy/paste this:
 
