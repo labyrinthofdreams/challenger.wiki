@@ -44,12 +44,6 @@ key=value pairs are as follows:
 
 The thread id
 
-### forumid
-
-The forum id
-
-**Note:** Since v2.0b6 this is no longer needed
-
 ### endtime
 
 Localtime for when the challenge ends. When the datetime is reached the program will remove the thread from being monitored and it will render a template file and make a new post to the thread with the winners (see templates below).
@@ -105,6 +99,7 @@ thread.users is a list of objects:
 > {% for user in thread.users %}  
 > Username: {{ user.username }}  
 > Profile URL: {{ user.profile }}  
+> Rank: {{ user.rank }}
 > Seen films: {{ user.seen }}  
 > Last post with seen film data: {{ user.last_post }}  
 > {% endfor %}
