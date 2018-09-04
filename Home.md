@@ -16,7 +16,7 @@ Or see the [Just Scan The Bloody Thread!](https://github.com/labyrinthofdreams/c
 
 This is a URL to the forum. It must be in the following format:
 
-http://www.icmforum.com/  
+https://forum.icmforum.com/  
 
 If you're using this on another forum replace iCheckMovies with your forum name
 
@@ -54,15 +54,11 @@ Now we get to the important part. When you see square brackets [] with text betw
 
 ### threadid
 
-This is the _thread id_. You can find this value in the URL when the thread has been opened. For instance in the URL below, the thread is **8024980**.
+This is the _thread id_. You can find this value in the URL when the thread has been opened. For instance in the URL below, the thread id is **3922**.
 
-http://s15.zetaboards.com/example/topic/8024980/1/
+https://forum.icmforum.com/viewtopic.php?f=9&t=3922
 
-### forumid
-
-**Note:** Since v2.0b6 this is no longer needed
-
-This is the _forum id_ where the thread was posted. To find this value open the forum section where the thread was posted. If the thread was posted under a section called "Challenges" on the iCM forum then the value is **3033868**
+Note: If you opened a thread and can't see the t= part, click the thread title link above the posts.
 
 ### endtime
 
@@ -157,6 +153,7 @@ The list of users contains a list of _objects_ so outputting them is slightly di
 > {% for user in thread.users %}  
 > Username: {{ user.username }}  
 > Profile URL: {{ user.profile }}  
+> Rank: {{ user.rank }}
 > Seen films: {{ user.seen }}  
 > Last post with seen film data: {{ user.last_post }}  
 > {% endfor %}
